@@ -1,0 +1,13 @@
+.env
+frontend/node_modules/
+frontend/dist/
+backend/.venv/
+backend/.deps/
+__pycache__/
+*.pyc
+*.pyc.*
+*.env
+
+# docker runtime stuff
+*.log
+.runtime/
